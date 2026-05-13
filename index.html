@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    :root {
+        --primary-colour: aliceblue;
+    }
+    body {
+        background-color: #18181b;
+        font-family: Arial, Helvetica, sans-serif;
+        color: var(--primary-colour);
+        display: flex;
+        flex-direction: column;
+        padding-bottom: 1em;
+    }
+    button {
+        margin: 1em;
+        background-color: transparent;
+        color: var(--primary-colour);
+        width: 7em;
+        height: 2.5em;
+        border-color: var(--primary-colour);
+        border-width: 0.1em;
+        box-shadow: 0.1em 0.1em 0.5em -0.2em var(--primary-colour);
+        border-radius: 2em;
+    }
+    .note {
+        background-color: transparent;
+        width: 40vw;
+        height: 35vh;
+        color: var(--primary-colour);
+        resize: both;
+        outline: none;
+    }
+    .note:focus {
+        /* border-color: var(--primary-colour); */
+        box-shadow: 0.5em 0.8em 1.5em -1em var(--primary-colour);
+    }
+</style>
+<body>
+    <h1>My Notes</h1>
+    <button id = "">Add Note</button>
+    <textarea class = "note" placeholder="Start witing.."></textarea>
+</body>
+<script src = "main.js"></script>
+</html>
