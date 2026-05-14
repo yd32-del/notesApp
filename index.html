@@ -40,11 +40,21 @@
         /* border-color: var(--primary-colour); */
         box-shadow: 0.5em 0.8em 1.5em -1em var(--primary-colour);
     }
+    .container {
+        display: flex;
+        flex-direction: column;
+    }
 </style>
 <body>
     <h1>My Notes</h1>
-    <button id = "">Add Note</button>
-    <textarea class = "note" placeholder="Start witing.."></textarea>
+    <button id = "addNote" onclick="addNote()">Add Note</button>
+    <!-- <div id = "container" class = "conatiner">
+        <textarea class = "note" placeholder="Start witing.."></textarea>
+        <button>Delete Note</button>
+    </div> -->
+    <!-- <button onclick = "deleteNote(document.lastElementChild)">Delete Note</button> -->
+
+    
 </body>
 <script src = "main.js"></script>
 </html>
